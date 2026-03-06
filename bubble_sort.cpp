@@ -21,7 +21,16 @@ void input ()
         }
     }
 
-   
+    cout << endl;
+    cout << "======================" << endl;
+    cout << "Masukkan elemen array" << endl;
+    cout << "======================" << endl;
+
+    for (int i = 0; i < n; i++)
+    {
+        cout << "Masukkan nilai ke -" << (i + 1) << ": ";
+        cin >> a[i];
+    }
 
 
 }
