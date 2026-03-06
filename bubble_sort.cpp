@@ -71,4 +71,11 @@ void Bubblesort ()
     }
 }
 
+int main ()
+{
+    input();
+    Bubblesort();
+    display();
 
+    return 0;
+}
